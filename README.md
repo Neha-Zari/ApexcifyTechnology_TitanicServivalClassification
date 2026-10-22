@@ -1,4 +1,4 @@
-# ApexcifyTechnology_TitanicServivalClassification
+TitanicServivalClassification
 This project was completed as part of my Data Science Internship at APEXCIFY Technologies.
 The goal of this task was to analyze the Titanic dataset, preprocess it, train machine learning models, and visualize the results in a user-friendly dashboard using Tkinter.
 
